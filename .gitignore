@@ -1,0 +1,6 @@
+.venv
+.env
+discord.log
+levels.json
+warns.json
+*.kate-swp

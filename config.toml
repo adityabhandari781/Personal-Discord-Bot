@@ -1,0 +1,30 @@
+[bot]
+prefix = "."
+
+[messages]
+welcome_message = "Welcome to the server!"
+
+[settings]
+logging_level = "DEBUG"
+remove_swears = true
+remove_links = false
+starboard_threshold = 4
+
+[channels]
+welcome = 1476950157395361872
+starboard = 1477539755779555389
+
+members = 1477544618768859136
+users = 1477544739812151296
+bots = 1477544808158593045
+boosts = 1477544857307316406
+
+server_log = 1477983832421437565
+member_log = 1477983857067298928
+
+spam_allowed = 1478019140781609020
+
+[etc]
+admin_role = 1477667723864445112
+server_invite = "https://discord.gg/ZjmssPet"
+badwords = ["nigger", "faggot"]

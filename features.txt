@@ -1,0 +1,39 @@
+- add buttons
+- pvt commands
+- dm capcha when first join
+
+GENERAL:
+    - join/leave/boost msgs in a specific channel with a specific channel ID. also when you join you get a dm from the bot
+    / reaction roles
+    - star board
+    - server stats (members, users, bots, boosts)
+    / poll
+    - levelling
+    notifications from api
+    fun msgs
+    - ping
+    - list (lists all commands)
+    - info (bot info)
+    - help
+    - serverinfo
+    - simonsays
+
+PERSONAL:
+    - userinfo
+    - avatar
+    - banner
+
+
+MODERATION:
+    - auto punishments (warn, timeout, kick, ban, unban, untimeout)
+    - warns
+    - member logs in moderation channel
+    / distilBERT for checking msgs
+    / antispam
+    - badwords
+    / scam link det
+    / give/revoke roles
+    - purge msgs
+    - lock channel & unlock
+    - check banlist
+    / report (reports a user with replied msg ID), reportlist, reportblacklist, reportlist clear,
